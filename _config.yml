@@ -13,7 +13,7 @@ title                    : "Isabella Ding"
 title_separator          : "-"
 name                     : &name "Isabella Ding"
 description              : &description "personal description"
-url                      : https://isabellading.github.io"
+url                      : "https://isabellading.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "DrBellaD/IsabellaDing"
 
