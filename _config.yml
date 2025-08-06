@@ -14,7 +14,7 @@ title_separator          : "-"
 name                     : &name "Isabella Ding"
 description              : &description "personal description"
 url                      : "https://isabellading.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
+baseurl                  : ""/IsabellaDing""
 repository               : "DrBellaD/IsabellaDing"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
